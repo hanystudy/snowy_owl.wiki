@@ -16,5 +16,5 @@ End-to-End tests costs the most time duration, and should be extremely unstable 
 
 Unfortunately, our problem ahead is a product with proper unit test coverage but end-to-end in mature stage, which is requested to perform continuous delivery for further feature development. How can we do fast regression before every release and make sure online risk as low as possible? Answer is more End-to-End tests.
 
-As I mentioned previously, kits of End-to-End testing are far from enough. For example, rare kits could help us write clean code for End-to-End tests, which is proved important to maintainability. Other benefit we want is like separation of concerns, fast fail and rerun particular test to verify. That make me build this kit [snowy_owl](https://github.com/hanystudy/snowy_owl).
+As I mentioned previously, kits of End-to-End testing are far from enough. For example, rare kits could help us write clean code for End-to-End tests, which is proved important to maintainability. Other benefit we want is like separation of concerns, fast fail and rerun particular test to verify. That makes me build this kit [snowy_owl](https://github.com/hanystudy/snowy_owl).
 
